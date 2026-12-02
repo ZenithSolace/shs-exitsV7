@@ -1,0 +1,6 @@
+{
+  "name": "SHS Exit — MMDBCSI College Pathways & University Directory",
+  "description": "SHS Exit: A QR Code-Accessible College Pathways and University Directory for Grade 12 Students of Mother Margherita De Brincat Catholic School, Inc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
